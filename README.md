@@ -64,7 +64,7 @@ sales-email-policy/
 
 本リポジトリの規程・実装を採用している組織を PR で追加してください。
 
-- 一般社団法人社会構想デザイン機構（ISVD）<https://isvd.or.jp/sales-email-policy> — 2026-06-01 適用開始
+- 一般社団法人社会構想デザイン機構（ISVD）<https://isvd.or.jp/sales-email-policy> — 2026-05-25 適用開始
 
 ## クイックスタート
 
@@ -74,7 +74,25 @@ sales-email-policy/
 4. [implementation/](implementation/) のコードを自社サイトに統合
 5. [database/](database/) の DDL を BigQuery 等に適用
 6. [operations/](operations/) のテンプレートで請求書・内容証明を作成
-7. サイトに規程を公開し、14日の周知期間後に適用開始
+7. サイトに規程を公開し、7〜14日の周知期間後に適用開始
+
+## Professional Adoption Support / 有償導入支援
+
+The full suite is open-sourced, so any organization may, in principle, adopt it independently. However, rather than directly using an AI-drafted regulation as-is, we recommend adapting it to your organization's business, operational structure, and legal-risk tolerance, with a review by your own legal counsel. The Institute (ISVD) offers paid adoption support in three tiers.
+
+本リポジトリは OSS として公開しているため、各組織が自前で導入することは制度上可能です。ただし AI 草案ベースの規程をそのまま採用するのではなく、各組織の事業内容・運用体制・法務リスク許容度に応じた調整と顧問弁護士のレビューを経ることを推奨しています。当法人（ISVD）では、本規程の他組織導入を伴走支援する有償サービスを提供しています。
+
+| Tier / 段階 | Scope / 内容 | Fee / 価格帯 | Lead time |
+|------------|-------------|------------|----------|
+| 1. Regulation customization + lawyer review arrangement / 規程カスタマイズ＋弁護士レビュー手配 | Adjusts the regulation draft to your business; arranges paid review by a partner law firm. / 規程草案調整 + 提携弁護士事務所への有償レビュー手配 | JPY 100,000–300,000 | 2–4 weeks |
+| 2. Regulation + implementation integration / 規程＋実装統合 | Includes form consent UI, API validation, BigQuery / Discord notification integration to your existing stack. / フォーム同意UI・APIバリデーション・BQ/Discord通知の実装統合 | JPY 500,000–1,000,000 | 4–8 weeks |
+| 3. Organization-wide operation + training + monthly reports / 全社運用化＋研修・月次レポート | Objection-handling training, monthly violation reports, regulation revision support, lawyer referral window for disputes. / 異議申立対応研修、月次違反レポート、規程改訂支援、紛争時の弁護士連携窓口 | JPY 1,500,000+ / annual | Custom |
+
+In light of Article 72 of the Attorneys Act, the Institute cannot itself act as legal representative in dispute handling (post-invoice response, litigation, payment demand). For dispute representation, the Institute refers clients to attorneys or law firms.
+
+弁護士法第72条との関係から、当法人は紛争代理（請求書発行後の対応、訴訟・支払督促等）の直接代理はできません。紛争代理が必要な局面では弁護士または弁護士法人をご紹介する設計としています。
+
+Initial paid consultation of 30 minutes (JPY 10,000 excl. tax) is available to discuss applicability and the most suitable tier. Contact: <https://isvd.or.jp/contact?subject=営業メール送信ポリシー導入のご相談> (ja) / <https://isvd.or.jp/en/contact?subject=Sales Email Policy adoption inquiry> (en).
 
 ## ライセンス
 
