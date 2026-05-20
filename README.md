@@ -64,7 +64,7 @@ sales-email-policy/
 
 本リポジトリの規程・実装を採用している組織を PR で追加してください。
 
-- 一般社団法人社会構想デザイン機構（ISVD）<https://isvd.or.jp/sales-email-policy> — 2026-05-25 適用開始
+- 一般社団法人社会構想デザイン機構（ISVD）<https://isvd.or.jp/sales-email-policy> — 2026-06-01 適用開始
 
 ## クイックスタート
 
